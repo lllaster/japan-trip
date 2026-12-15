@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>日本6日行程 · 加长放松版（2027年1月下旬）</title>
+<style>
+  body { font-family: "Microsoft YaHei", sans-serif; max-width: 1100px; margin: 20px auto; padding: 0 16px; color: #222; }
+  h1 { font-size: 23px; }
+  h2 { font-size: 18px; margin: 28px 0 12px; padding-left: 10px; border-left: 5px solid #0b4f2e; }
+  .banner { background: #0b4f2e; color: #fff; padding: 14px 18px; border-radius: 8px; margin-bottom: 14px; font-size: 14px; line-height: 1.9; }
+  .banner b { color: #ffd76e; }
+  .nights { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
+  .nights span { background: #eef4f0; border: 1px solid #bcd4c5; color: #0b4f2e; border-radius: 16px; padding: 4px 12px; font-size: 13px; }
+  .day { border: 1px solid #ddd; border-radius: 10px; margin-bottom: 22px; overflow: hidden; }
+  .day h3 { margin: 0; padding: 11px 14px; font-size: 17px; background: #f2f2f2; }
+  .day h3 .hotel { float: right; font-size: 12px; background: #0b4f2e; color: #fff; border-radius: 12px; padding: 3px 10px; font-weight: normal; margin-top: 2px; }
+  .key { background: #fff4d6; border: 1px solid #e8cf8a; border-radius: 8px; padding: 9px 13px; font-size: 13.5px; line-height: 1.7; margin: 10px 12px 0; }
+  .key b { color: #a35400; }
+  .key b.hot { color: #c0392b; }
+  .tl { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 12px 2px; }
+  .tl span { background: #eef4f0; border: 1px solid #c5dccd; color: #0b4f2e; border-radius: 6px; padding: 3px 8px; font-size: 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(235px, 1fr)); gap: 12px; padding: 12px; }
+  .card { border: 1px solid #ddd; border-radius: 8px; overflow: hidden; background: #fff; display: flex; flex-direction: column; }
+  .card img { width: 100%; height: 148px; object-fit: cover; display: block; }
+  .card.noimg .cap { background: #faf8f3; }
+  .cap { padding: 9px 11px 11px; font-size: 13px; line-height: 1.6; flex: 1; }
+  .cap .name { font-weight: bold; font-size: 14.5px; margin-bottom: 3px; }
+  .tag { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 9px; margin-left: 4px; vertical-align: 1px; }
+  .t-shrine { background: #efe3d3; color: #7a4a1d; }
+  .t-onsen { background: #ffe3e3; color: #a33; }
+  .t-anime { background: #f3e3ff; color: #6a2ea0; }
+  .t-seas  { background: #fff2b8; color: #8a6d00; }
+  .t-city  { background: #e8e8e8; color: #444; }
+  .t-winter{ background: #d9f2e4; color: #0b6b3a; }
+  .t-move  { background: #e3ecf5; color: #2b5f8a; }
+  .t-food  { background: #ffe9e3; color: #a3482b; }
+  .t-must  { background: #fdeaea; color: #a33; }
+  .t-relax { background: #f0e8fa; color: #6a3fa0; }
+  .dl { margin-top: 2px; }
+  .dl b { color: #0b4f2e; }
+  .dl b.hot { color: #c0392b; }
+  .note { background: #fff9e8; border: 1px solid #ead9a8; border-radius: 8px; padding: 8px 12px; font-size: 13px; line-height: 1.8; margin: 0 12px 12px; }
+  .note.red { background: #fdf1ef; border-color: #e2b6b0; color: #7a2e24; }
+  .hbox { border: 1px solid #ddd; border-radius: 10px; margin-bottom: 20px; overflow: hidden; }
+  .hbox h3 { margin: 0; padding: 11px 14px; font-size: 16px; background: #f2f2f2; }
+  .hbox ol { margin: 10px 14px 14px; padding-left: 22px; }
+  .hbox li { font-size: 13.5px; line-height: 1.9; }
+  .hbox li a { color: #0b5fa5; text-decoration: none; }
+  .hbox li a:hover { text-decoration: underline; }
+  .price { background: #eef4f0; color: #0b4f2e; border-radius: 5px; padding: 1px 7px; font-size: 12.5px; font-weight: bold; white-space: nowrap; }
+  table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+  th, td { border: 1px solid #ddd; padding: 7px 10px; text-align: left; }
+  th { background: #f2f2f2; }
+  .steps { font-size: 13.5px; line-height: 2; margin: 0; padding-left: 20px; }
+  .steps b { color: #0b4f2e; }
+  .foot { font-size: 12px; color: #777; margin: 20px 0; line-height: 1.8; }
+</style>
+</head>
+<body>
+<h1>日本6日行程 · 加长放松版（2027年1月下旬）</h1>
+
+<div class="banner">
+<b>住宿节奏：</b>东京夜景酒店2晚 → <b>热海榻榻米海景温泉2晚（连住）</b> → 河口湖山+湖景温泉旅馆1晚 → 飞回上海<br>
+<b>节奏设计：</b>D3伊豆重头戏 → <b>D4热海躺平缓冲日</b> → D5富士全程citywalk（重点日）→ D6轻松返程。累一天歇一天，温泉夜不再是"赶场后的住宿"。
+</div>
+
+<div class="nights">
+  <span>N1 东京·夜景</span><span>N2 东京·夜景</span><span>N3 热海·榻榻米海景</span><span>N4 热海·连住</span><span>N5 河口湖·山湖景</span><span>N6 回家</span>
+</div>
+
+<!-- ================= D1 ================= -->
+<div class="day">
+<h3>D1 · 落地东京 · 夜观东京塔 <span class="hotel">宿：新宿歌舞伎町夜景酒店</span></h3>
+<div class="key"><b>本日重点：</b>东京塔<b class="hot">晚上看</b>——塔身16:50点亮，增上寺门前是免费最佳机位（古寺+亮塔同框），看完再去丸之内点灯。</div>
+<div class="tl"><span>12:00 落地羽田</span><span>14:00 涩谷</span><span>17:30 增上寺+东京塔亮灯</span><span>19:30 丸之内点灯</span><span>21:00 新宿</span></div>
+<div class="grid">
+  <div class="card"><img src="japan-trip-img/zojoji.jpg"><div class="cap">
+    <div class="name">东京塔·夜景<span class="tag t-city">城市</span><span class="tag t-must">指定✓</span></div>
+    <div class="dl"><b>看点</b> 增上寺古寺+亮灯东京塔同框，冬季空气通透</div>
+    <div class="dl"><b>停留</b> 1.5h（17:30-19:00）</div>
+    <div class="dl"><b>提示</b> 16:50亮灯；寺前广场免费机位；想登塔约¥1200</div>
+  </div></div>
+  <div class="card"><img src="japan-trip-img/tokyo_illumi.jpg"><div class="cap">
+    <div class="name">丸之内·冬日点灯<span class="tag t-winter">季节✓</span></div>
+    <div class="dl"><b>看点</b> 1.2km香槟金灯树大道</div>
+    <div class="dl"><b>停留</b> 1h</div>
+    <div class="dl"><b>提示</b> 17:00-23:00，免费</div>
+  </div></div>
+  <div class="card"><img src="japan-trip-img/tokyo_shibuya.jpg"><div class="cap">
+    <div class="name">涩谷（可选）<span class="tag t-city">城市</span></div>
+    <div class="dl"><b>看点</b> 世界最繁忙路口</div>
+    <div class="dl"><b>停留</b> 1.5h</div>
+    <div class="dl"><b>提示</b> 时间紧可跳过</div>
+  </div></div>
+</div>
+<div class="note">宿：新宿歌舞伎町（窗外霓虹灯海+下楼就是商圈）——10家夜景酒店清单见页底。</div>
+</div>
+
+<!-- ================= D2 ================= -->
+<div class="day">
+<h3>D2 · 川越神社日 + 秋叶原夜 <span class="hotel">宿：东京（同酒店）</span></h3>
+<div class="key"><b>本日重点：</b>冰川神社（指定项）+藏造老街，傍晚回东京直奔秋叶原（指定项）。</div>
+<div class="tl"><span>09:30 池袋出发</span><span>10:00 冰川神社</span><span>11:30 老街+时之钟</span><span>13:00 喜多院</span><span>16:30 回东京</span><span>18:00 秋叶原</span></div>
+<div class="grid">
+  <div class="card"><img src="japan-trip-img/kawagoe_hikawa.jpg"><div class="cap">
+    <div class="name">冰川神社<span class="tag t-shrine">神社</span><span class="tag t-must">指定✓</span></div>
+    <div class="dl"><b>看点</b> 结缘名社+绘马隧道</div>
+    <div class="dl"><b>停留</b> 45min</div>
+    <div class="dl"><b>提示</b> 免费；川越站巴士10分钟</div>
+  </div></div>
+  <div class="card"><img src="japan-trip-img/kawagoe_street.jpg"><div class="cap">
+    <div class="name">藏造老街<span class="tag t-city">老街</span></div>
+    <div class="dl"><b>看点</b> "小江户"黑墙仓库群+红薯点心</div>
+    <div class="dl"><b>停留</b> 1h</div>
+    <div class="dl"><b>提示</b> 从冰川神社步行15分钟</div>
+  </div></div>
+  <div class="card"><img src="japan-trip-img/tokinokane.jpg"><div class="cap">
+    <div class="name">时之钟<span class="tag t-city">老街</span></div>
+    <div class="dl"><b>看点</b> 川越地标钟楼</div>
+    <div class="dl"><b>停留</b> 15min</div>
+    <div class="dl"><b>提示</b> 每天6/12/15/18点鸣钟</div>
+  </div></div>
+  <div class="card"><img src="japan-trip-img/kita_in.jpg"><div class="cap">
+    <div class="name">喜多院<span class="tag t-shrine">神社</span></div>
+    <div class="dl"><b>看点</b> 五百罗汉阵+德川家光出生间</div>
+    <div class="dl"><b>停留</b> 1h</div>
+    <div class="dl"><b>提示</b> 门票约¥400；想加码可顺路去川越熊野神社（开运神社，老街北端）</div>
+  </div></div>
+  <div class="card"><img src="japan-trip-img/tokyo_akiba.jpg"><div class="cap">
+    <div class="name">秋叶原<span class="tag t-anime">动漫</span><span class="tag t-must">指定✓</span></div>
+    <div class="dl"><b>看点</b> 电器街+Animate+らしんばん+扭蛋馆</div>
+    <div class="dl"><b>停留</b> 2.5h（18:00-20:30）</div>
+    <div class="dl"><b>提示</b> 大店开到21-22点；晚上比白天热闹</div>
+  </div></div>
+</div>
+<div class="note">交通：池袋→川越 东武东上线30分钟；回程池袋转山手线20分钟到秋叶原。</div>
+</div>
+
+<!-- ================= D3 ================= -->
+<div class="day">
+<h3>D3 · 伊豆重头戏（大室山+城崎海岸） <span class="hotel">宿：热海榻榻米海景温泉（第1晚）</span></h3>
+<div class="key"><b>本日重点：</b>大室山+城崎海岸（指定项）+热海樱，晚上住进榻榻米海景旅馆。<b class="hot">若大室山缆车停运，改到明天早上去（见D4），今天只玩城崎海岸+热海樱</b>——这就是加一天的底气。</div>
+<div class="tl"><span>08:00 东京发</span><span>09:00 热海·存行李</span><span>10:00 伊东</span><span>10:30 大室山</span><span>12:30 城崎海岸</span><span>15:00 回热海</span><span>15:30 热海樱</span><span>17:30 入住旅馆</span><span>18:30 会席</span></div>
+<div class="grid">
+  <div class="card"><img src="japan-trip-img/izu_omuro.jpg"><div class="cap">
+    <div class="name">大室山<span class="tag t-anime">动漫</span><span class="tag t-must">指定✓</span></div>
+    <div class="dl"><b>看点</b> 《你的名字》陨石坑原型，缆车360°全景+冬季金色枯草</div>
+    <div class="dl"><b>停留</b> 1.5h</div>
+    <div class="dl"><b>提示</b> 缆车约¥50往返；<b class="hot">强风停运，出发前查；停运挪D4早</b></div>
+  </div></div>
+  <div class="card"><img src="japan-trip-img/izu_jogasaki.jpg"><div class="cap">
+    <div class="name">城崎海岸·门胁吊桥<span class="tag t-seas">海岸</span><span class="tag t-must">指定✓</span></div>
+    <div class="dl"><b>看点</b> 熔岩断崖+吊桥+灯塔</div>
+    <div class="dl"><b>停留</b> 1.5h</div>
+    <div class="dl"><b>提示</b> 海风大；午餐在伊东站前吃海鲜丼</div>
+  </div></div>
+  <div class="card noimg"><div class="cap">
+    <div class="name">热海 · 糸川热海樱<span class="tag t-winter">季节✓</span></div>
+    <div class="dl"><b>看点</b> 1/9-2/7祭期，1月下旬见顷，夜灯饰17:00-23:00</div>
+    <div class="dl"><b>停留</b> 1h</div>
+    <div class="dl"><b>提示</b> 免费；热海站步行20分钟，看完正好入住</div>
+  </div></div>
+  <div class="card"><img src="japan-trip-img/atami.jpg"><div class="cap">
+    <div class="name">榻榻米海景温泉旅馆<span class="tag t-onsen">温泉</span><span class="tag t-must">指定✓</span></div>
+    <div class="dl"><b>看点</b> 和室榻榻米+窗外相模湾+会席晚餐</div>
+    <div class="dl"><b>停留</b> 两整晚</div>
+    <div class="dl"><b>提示</b> 订"和室オーシャンビュー"，<b class="hot">连住2晚不搬行李</b>；清单见页底「热海」</div>
+  </div></div>
+</div>
+<div class="note">交通：东京→热海 踊子号约1h（或新干线47分钟）；热海→伊东 JR25分钟。行李到热海先送酒店寄存，轻装玩伊东。</div>
+</div>
+
+<!-- ================= D4 ================= -->
+<div class="day">
+<h3>D4 · 热海躺平（缓冲日） <span class="hotel">宿：热海榻榻米海景温泉（第2晚·连住）</span></h3>
+<div class="key"><b>本日重点：</b><b class="hot">今天的任务就是没有任务</b>——自然醒+晨泡+海边散步，下午热海梅园（1月下旬梅まつり正当时）。D3大室山若没去成，今早9:00去伊东补，下午梅园不变。</div>
+<div class="tl"><span>08:30 晨泡+早餐</span><span>10:00 海边散步</span><span>11:00 热海梅园</span><span>13:00 海鲜午餐</span><span>15:00 海边咖啡/午睡</span><span>18:00 会席</span><span>20:00 泡汤</span></div>
+<div class="grid">
+  <div class="card"><img src="japan-trip-img/atami.jpg"><div class="cap">
+    <div class="name">晨泡+海边散步<span class="tag t-relax">放松</span></div>
+    <div class="dl"><b>看点</b> 晨光下的相模湾，温泉泡到手指发皱再出门</div>
+    <div class="dl"><b>停留</b> 08:30-10:30</div>
+    <div class="dl"><b>提示</b> 今天没有任何硬任务，睡过头也没关系</div>
+  </div></div>
+  <div class="card"><img src="japan-trip-img/atami_baien.jpg"><div class="cap">
+    <div class="name">热海梅园<span class="tag t-winter">季节✓</span></div>
+    <div class="dl"><b>看点</b> 梅まつり1/9-3月上旬，1月下旬早咲品种已开（图为往年实拍）</div>
+    <div class="dl"><b>停留</b> 1.5h</div>
+    <div class="dl"><b>提示</b> 门票约¥300；热海站巴士15分钟；园内还有足汤</div>
+  </div></div>
+  <div class="card noimg"><div class="cap">
+    <div class="name">海鲜午餐<span class="tag t-food">美食</span></div>
+    <div class="dl"><b>看点</b> 金目鲷煮付け/海鲜丼，热海站前商店街</div>
+    <div class="dl"><b>停留</b> 1h</div>
+    <div class="dl"><b>提示</b> 两天都在这，可以把热海名店慢慢试</div>
+  </div></div>
+  <div class="card noimg"><div class="cap">
+    <div class="name">下午自由<span class="tag t-relax">放松</span></div>
+    <div class="dl"><b>看点</b> サンビーチ发呆 / 海边咖啡店 / 回旅馆睡午觉</div>
+    <div class="dl"><b>停留</b> 15:00-17:30</div>
+    <div class="dl"><b>提示</b> 建议午睡——明后天还有富士等着</div>
+  </div></div>
+</div>
+<div class="note">今天的作用：① 给D3做缓冲（缆车停运挪今天）② 把温泉旅馆真正"住"出来（两晚连住，不用赶着退房）③ 让D5富士日满状态出发。</div>
+</div>
+
+<!-- ================= D5 ================= -->
+<div class="day">
+<h3>D5 · 直奔富士（行程核心日） <span class="hotel">宿：河口湖山+湖景温泉旅馆</span></h3>
+<div class="key"><b>本日重点：</b>上午从伊豆<b class="hot">直奔富士</b>——午后到日落完成全程citywalk：忠灵塔→本町商店街→北口本宮→湖畔黄昏，晚上住进山湖景旅馆。昨天躺平了一天，今天状态拉满。</div>
+<div class="tl"><span>08:30 热海发</span><span>09:00 三岛·三嶋大社</span><span>10:30 御殿場</span><span>12:30 河口湖·存行李</span><span>12:45 罗森打卡</span><span>13:30 忠灵塔</span><span>14:45 本町商店街</span><span>15:30 北口本宮</span><span>16:30 湖畔黄昏</span><span>17:30 入住</span><span>18:30 会席</span></div>
+<div class="grid">
+  <div class="card"><img src="japan-trip-img/izu2.jpg"><div class="cap">
+    <div class="name">三嶋大社<span class="tag t-shrine">神社</span></div>
+    <div class="dl"><b>看点</b> 伊豆一宫千年大社</div>
+    <div class="dl"><b>停留</b> 40min</div>
+    <div class="dl"><b>提示</b> 免费；热海→三岛JR20分钟，中转不绕路</div>
+  </div></div>
+  <div class="card noimg"><div class="cap">
+    <div class="name">中转路线·上午版<span class="tag t-move">交通</span></div>
+    <div class="dl"><b>路线</b> 三島→沼津→御殿場（JR）→河口湖（巴士1h05），约2h</div>
+    <div class="dl"><b>停留</b> —</div>
+    <div class="dl"><b>提示</b> 12:30前后到河口湖；行李先送旅馆寄存（或车站柜），轻装citywalk</div>
+  </div></div>
+  <div class="card"><img src="japan-trip-img/lawson.jpg"><div class="cap">
+    <div class="name">⓪ 富士山罗森·网红机位<span class="tag t-city">街拍</span></div>
+    <div class="dl"><b>看点</b> 便利店+富士山同框（图为往年实拍，无幕时期）</div>
+    <div class="dl"><b>停留</b> 15min</div>
+    <div class="dl"><b>提示</b> 河口湖站步行10分钟；<b class="hot">现在有低幕+护栏+警备员，拍得到但别站车道</b>；人多就去1公里外"役場前店"同款构图；想要无人版D6早上7点前来</div>
+  </div></div>
+  <div class="card"><img src="japan-trip-img/fuji2.jpg"><div class="cap">
+    <div class="name">① 忠灵塔·午后金富士<span class="tag t-shrine">神社</span></div>
+    <div class="dl"><b>看点</b> 五重塔+富士，午后光线渐转金黄，日落前是经典机位</div>
+    <div class="dl"><b>停留</b> 13:30-14:45</div>
+    <div class="dl"><b>提示</b> 下吉田站步行20分钟上山；台阶可能结冰</div>
+  </div></div>
+  <div class="card noimg"><div class="cap">
+    <div class="name">② 本町商店街<span class="tag t-city">街拍</span></div>
+    <div class="dl"><b>看点</b> 商店街尽头突然出现巨大富士</div>
+    <div class="dl"><b>停留</b> 30min</div>
+    <div class="dl"><b>提示</b> <b class="hot">站人行道拍，别站马路</b></div>
+  </div></div>
+  <div class="card"><img src="japan-trip-img/fuji_sengen.jpg"><div class="cap">
+    <div class="name">③ 北口本宮浅間神社<span class="tag t-shrine">神社</span></div>
+    <div class="dl"><b>看点</b> 富士信仰总社+杉木参道</div>
+    <div class="dl"><b>停留</b> 40min</div>
+    <div class="dl"><b>提示</b> 富士吉田站旁，citywalk第三站</div>
+  </div></div>
+  <div class="card noimg"><div class="cap">
+    <div class="name">④ 湖畔黄昏<span class="tag t-winter">1月✓</span></div>
+    <div class="dl"><b>看点</b> 落日余晖里的湖面富士</div>
+    <div class="dl"><b>停留</b> 16:30-17:15</div>
+    <div class="dl"><b>提示</b> 湖边风大；拍完正好回旅馆入住泡汤</div>
+  </div></div>
+  <div class="card"><img src="japan-trip-img/fuji_onsen.jpg"><div class="cap">
+    <div class="name">山+湖景温泉旅馆<span class="tag t-onsen">温泉</span></div>
+    <div class="dl"><b>看点</b> 露天风吕正对富士+湖</div>
+    <div class="dl"><b>停留</b> 一整晚</div>
+    <div class="dl"><b>提示</b> 订"全室富士+湖景"旅馆；晚餐建议订19:00晚档并备注到达时间；清单见页底「富士」</div>
+  </div></div>
+</div>
+<div class="note">河口湖站→下吉田 富士急行5分钟。全程citywalk四站连走，边走边拍约3.5h——富士给足时间的一天。</div>
+</div>
+
+<!-- ================= D6 ================= -->
+<div class="day">
+<h3>D6 · 轻松返程 <span class="hotel">宿：飞机上</span></h3>
+<div class="key"><b>本日重点：</b><b class="hot">最后一天只动脑不动腿</b>——清晨湖边看逆富士，大石公园散步发呆，中午巴士去机场。零硬任务。</div>
+<div class="tl"><span>06:30 湖畔晨景</span><span>08:30 早餐退房</span><span>09:30 大石公园发呆</span><span>11:30 河口湖站</span><span>12:00 羽田巴士</span><span>15:00 羽田</span><span>18:00+ 起飞</span></div>
+<div class="grid">
+  <div class="card"><img src="japan-trip-img/fuji1.jpg"><div class="cap">
+    <div class="name">河口湖晨景<span class="tag t-winter">1月✓</span></div>
+    <div class="dl"><b>看点</b> 清晨湖面"逆富士"倒影，全天概率最高</div>
+    <div class="dl"><b>停留</b> 06:30-08:00</div>
+    <div class="dl"><b>提示</b> 旅馆退房前先去湖边</div>
+  </div></div>
+  <div class="card"><img src="japan-trip-img/oishi_park.jpg"><div class="cap">
+    <div class="name">大石公园·散步发呆<span class="tag t-relax">放松</span></div>
+    <div class="dl"><b>看点</b> 湖边长椅+富士全景，冬季人少安静</div>
+    <div class="dl"><b>停留</b> 1.5h</div>
+    <div class="dl"><b>提示</b> 站前巴士10分钟；湖边咖啡店坐到中午再走</div>
+  </div></div>
+  <div class="card noimg"><div class="cap">
+    <div class="name">返程交通<span class="tag t-move">交通</span></div>
+    <div class="dl"><b>路线</b> 河口湖站→羽田机场直通巴士（约2.5h，班次少出发前查时刻）</div>
+    <div class="dl"><b>停留</b> —</div>
+    <div class="dl"><b>提示</b> 班次不合就：河口湖→新宿巴士（2h）→京急机场线；<b class="hot">回程机票订18:00后</b></div>
+  </div></div>
+</div>
+<div class="note red">今天唯一任务是"赶上巴士"——晨景看完就进入度假尾声模式，慢慢收拾。</div>
+</div>
+
+<!-- ================= 住宿推荐 ================= -->
+<h2>住宿推荐 · 按预算排（点击酒店名直达booking.com）</h2>
+<div class="note">链接日期为示例（1/21-1/26），点开改成实际日期。booking上没有的日式旅馆用jalan/楽天搜同名；价格为1人1晚参考。</div>
+
+<div class="hbox">
+<h3>东京 · 市区夜景酒店（2晚）</h3>
+<ol>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=アパホテル 東新宿 歌舞伎町タワー&checkin=2027-01-21&checkout=2027-01-23&group_adults=1&no_rooms=1">アパホテル〈東新宿 歌舞伎町タワー〉</a> <span class="price">¥400-450/人起</span> — 17层+高層夜景房，免费大浴场，楼下就是歌舞伎町</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=ホテルサンルートプラザ新宿&checkin=2027-01-21&checkout=2027-01-23&group_adults=1&no_rooms=1">ホテルサンルートプラザ新宿</a> <span class="price">¥450-650/人起</span> — 南口高层，性价比+夜景</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=新宿ワシントンホテル&checkin=2027-01-21&checkout=2027-01-23&group_adults=1&no_rooms=1">新宿ワシントンホテル</a> <span class="price">¥500-700/人起</span> — 高层夜景房，机场巴士直达</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=HOTEL GROOVE SHINJUKU&checkin=2027-01-21&checkout=2027-01-23&group_adults=1&no_rooms=1">HOTEL GROOVE SHINJUKU</a> <span class="price">¥700-1000/人起</span> — 歌舞伎町塔18-38层全室落地窗夜景</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=京王プラザホテル&checkin=2027-01-21&checkout=2027-01-23&group_adults=1&no_rooms=1">京王プラザホテル新宿</a> <span class="price">¥800-1200/人起</span> — 老牌高层，西新宿天际线</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=サンシャインシティプリンスホテル&checkin=2027-01-21&checkout=2027-01-23&group_adults=1&no_rooms=1">サンシャインシティプリンスホテル（池袋）</a> <span class="price">¥600-1000/人起</span> — 池袋高层夜景，川越/秋叶原都顺路</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=ホテルメトロポリタン&checkin=2027-01-21&checkout=2027-01-23&group_adults=1&no_rooms=1">ホテルメトロポリタン（池袋）</a> <span class="price">¥700-1000/人起</span> — 池袋站直结</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=渋谷ストリームエクセルホテル東急&checkin=2027-01-21&checkout=2027-01-23&group_adults=1&no_rooms=1">渋谷ストリームエクセルホテル東急</a> <span class="price">¥800-1200/人起</span> — 窗外涩谷灯海</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=セルリアンタワー東急ホテル&checkin=2027-01-21&checkout=2027-01-23&group_adults=1&no_rooms=1">セルリアンタワー東急ホテル（渋谷）</a> <span class="price">¥1200-1800/人起</span> — 涩谷高层地标全景</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=Bellustar Tokyo&checkin=2027-01-21&checkout=2027-01-23&group_adults=1&no_rooms=1">Bellustar Tokyo（39-47层）</a> <span class="price">¥7000+/人</span> — 顶层奢牌，看个价格</li>
+</ol>
+</div>
+
+<div class="hbox">
+<h3>热海 · 海景温泉（连住2晚，★=榻榻米和室房型）</h3>
+<ol>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=亀の井ホテル 熱海 別館&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1">亀の井ホテル熱海別館 ★</a> <span class="price">¥680/人起</span> — <b>全室海景+和室34㎡榻榻米</b>，会席两餐，金目鲷好评——<b>你的需求正中靶心</b></li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=リゾーピア熱海&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1">リゾーピア熱海</a> <span class="price">¥700-1550/人</span> — 全室+大浴场全海景，有和洋室，站前接驳</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=熱海後楽園ホテル&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1">熱海後楽園ホテル ★</a> <span class="price">¥1150-2500/人</span> — 塔楼高层<b>和室海景</b>大房，源泉挂流贷切风吕</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=リブマックスリゾート熱海Ocean&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1">リブマックスリゾート熱海Ocean</a> <span class="price">¥1150-1500/人</span> — 全室海景+客室露天风吕（洋室为主）</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=ホテルニューさがみや&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1">ホテルニューさがみや</a> <span class="price">¥1550/人起</span> — 热海港前，全室海侧</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=ISHINOYA 熱海&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1">石のや熱海 ISHINOYA</a> <span class="price">¥1500+/人</span> — 全22室海景和モダン，高级档</li>
+</ol>
+<div class="note">热海另收宿泊税¥10/人/晚+入汤税¥7.5。订房认准房型写"和室オーシャンビュー"，连住2晚通常有优惠价。</div>
+</div>
+
+<div class="hbox">
+<h3>富士 · 山+湖双景温泉旅馆（河口湖，1晚）</h3>
+<ol>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=グリーンレイク 河口湖&checkin=2027-01-24&checkout=2027-01-25&group_adults=1&no_rooms=1">グリーンレイク</a> <span class="price">¥310/人起</span> — 最便宜湖景温泉</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=河口湖パークホテル&checkin=2027-01-24&checkout=2027-01-25&group_adults=1&no_rooms=1">河口湖パークホテル</a> <span class="price">¥350/人起</span> — 湖景房+温泉</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=富ノ湖ホテル&checkin=2027-01-24&checkout=2027-01-25&group_adults=1&no_rooms=1">富ノ湖ホテル</a> <span class="price">¥440/人起</span> — 湖景+富士景房</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=サニーデ・リゾート千一景&checkin=2027-01-24&checkout=2027-01-25&group_adults=1&no_rooms=1">サニーデ・リゾート千一景</a> <span class="price">¥450/人起</span> — 全馆湖侧，大浴场看富士</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=湖のホテル 河口湖&checkin=2027-01-24&checkout=2027-01-25&group_adults=1&no_rooms=1">湖のホテル</a> <span class="price">¥700/人起</span> — <b>全室富士+湖景</b>，性价比之王</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=ホテルレジーナ河口湖&checkin=2027-01-24&checkout=2027-01-25&group_adults=1&no_rooms=1">ホテルレジーナ河口湖</a> <span class="price">¥660/人起</span> — 湖景温泉</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=ホテル美富士園&checkin=2027-01-24&checkout=2027-01-25&group_adults=1&no_rooms=1">ホテル美富士園</a> <span class="price">¥735/人起</span> — 湖+富士双景</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=レイクランドホテルみづのさと&checkin=2027-01-24&checkout=2027-01-25&group_adults=1&no_rooms=1">レイクランドホテルみづのさと</a> <span class="price">¥860/人起</span> — <b>全室富士+湖景</b></li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=富士ビューホテル&checkin=2027-01-24&checkout=2027-01-25&group_adults=1&no_rooms=1">富士ビューホテル</a> <span class="price">¥1050/人起</span> — 富士侧房正对山体</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=THE KUKUNA&checkin=2027-01-24&checkout=2027-01-25&group_adults=1&no_rooms=1">風のテラスKUKUNA</a> <span class="price">¥1150/人起</span> — 全景湖+富士</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=秀峰閣湖月&checkin=2027-01-24&checkout=2027-01-25&group_adults=1&no_rooms=1">秀峰閣 湖月</a> <span class="price">¥1500-1650/人</span> — <b>全室湖+富士，露天风吕正对富士（最推荐）</b></li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=富士吟景&checkin=2027-01-24&checkout=2027-01-25&group_adults=1&no_rooms=1">湖楽おんやど富士吟景</a> <span class="price">¥1600/人起</span> — 湖+富士景会席</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=湖山亭うぶや&checkin=2027-01-24&checkout=2027-01-25&group_adults=1&no_rooms=1">湖山亭うぶや</a> <span class="price">¥1800+/人</span> — 全室正面富士+湖，顶级档</li>
+  <li><a href="https://www.booking.com/searchresults.zh-cn.html?ss=ラビスタ富士河口湖&checkin=2027-01-24&checkout=2027-01-25&group_adults=1&no_rooms=1">ラビスタ富士河口湖</a> <span class="price">¥2000+/人</span> — 阳台私汤+富士，顶级档</li>
+</ol>
+</div>
+
+<h2>预算（每人，6天5晚）</h2>
+<table>
+  <tr><th>项目</th><th>金额</th><th>说明</th></tr>
+  <tr><td>机票 上海↔东京</td><td>¥1500-2500</td><td>去程中午前到，回程18:00后起飞</td></tr>
+  <tr><td>住宿 5晚</td><td>¥2900-5400</td><td>东京夜景×2（¥800-1400）+ 热海榻榻米海景×2（¥1360-2300，连住有优惠）+ 河口湖山湖景×1（¥700-1650）</td></tr>
+  <tr><td>交通</td><td>¥800-1000</td><td>踊子号+伊东往返+御殿場线+富士回游/巴士+羽田巴士</td></tr>
+  <tr><td>吃饭</td><td>¥2000-3000</td><td>旅馆含两餐×3晚，其余自费（6天）</td></tr>
+  <tr><td><b>合计</b></td><td><b>约¥7200-11900</b></td><td>不含购物；比5天版多约¥800-1500</td></tr>
+</table>
+
+<h2>预订顺序</h2>
+<ol class="steps">
+  <li><b>1. 机票</b>——现在订（去程中午前到 / 回程18:00后起飞，6天）</li>
+  <li><b>2. 热海旅馆</b>——尽早订，<b>连住2晚</b>（选"和室オーシャンビュー"房型）</li>
+  <li><b>3. 河口湖旅馆</b>——尽早订（晚餐选19:00晚档，备注17:30后到达）</li>
+  <li><b>4. 东京夜景酒店</b>——booking上订，选高层房型</li>
+</ol>
+
+<h2>出门前检查单</h2>
+<ol class="steps">
+  <li>装备：羽绒服+围巾手套+防滑鞋</li>
+  <li>手机加Suica交通卡</li>
+  <li>D3大室山缆车运行状况出发前查（停运→挪D4早）</li>
+  <li>三晚温泉旅馆的晚餐时间（入住时确认）</li>
+  <li>D6河口湖→羽田直通巴士时刻表提前查</li>
+</ol>
+
+<div class="foot">
+  图片：Wikimedia Commons 往年实拍。酒店价格：Jalan/楽天/一休/阪急交通社等渠道2027年1月公开价（booking程序化访问被拦截，链接可点开看实时房价）；热海樱祭期1/9-2/7、热海梅园梅まつり1/9-3月上旬已核对。<br>
+  价格来源：<a href="https://www.jalan.net/yad342858/">リブマックス熱海Ocean</a> · <a href="https://www.jalan.net/yad301309/">ISHINOYA熱海</a> · <a href="https://www.hankyu-travel.com/tour/detail_d.php?p_course_id=SHN0038&p_hei=10">リゾーピア熱海</a> · <a href="https://www.jtb.co.jp/kokunai-hotel/htl/4329117/plan/">亀の井ホテル熱海別館</a> · <a href="https://travel.rakuten.co.jp/ranking/onsen/yamanashi/kawaguchiko_0001_1_0_0_0.html">河口湖旅馆排行</a> · <a href="https://www.jalan.net/onsen/LRG_150600.html">じゃらん温泉ガイド</a> · <a href="https://www.jalan.net/yad358250/kuchikomi/tag/view/">アパ歌舞伎町タワー</a> · <a href="https://travel.rakuten.co.jp/package/jr/hotel_info_plan_detail/184501/6302371/">HOTEL GROOVE</a>
+</div>
+<div class="foot"><details><summary>图片来源与作者（Wikimedia Commons，点击展开）</summary><ul><li>zojoji.jpg — <a href="https://commons.wikimedia.org/wiki/File:Tokyo Marathon 2010 Tokyo Tower and Zojoji.jpg">File:Tokyo Marathon 2010 Tokyo Tower and Zojoji.jpg</a></li><li>tokyo_illumi.jpg — <a href="https://commons.wikimedia.org/wiki/File:Light decoration in Marunouchi, Tokyo (11153980263).jpg">File:Light decoration in Marunouchi, Tokyo (11153980263).jpg</a></li><li>tokyo_shibuya.jpg — <a href="https://commons.wikimedia.org/wiki/File:Shibuya Crossing, Aerial.jpg">File:Shibuya Crossing, Aerial.jpg</a></li><li>kawagoe_hikawa.jpg — <a href="https://commons.wikimedia.org/wiki/File:Kawagoe Hikawa Shrine, Kawagoe City; December 2019 (01).jpg">File:Kawagoe Hikawa Shrine, Kawagoe City; December 2019 (01).jpg</a></li><li>kawagoe_street.jpg — <a href="https://commons.wikimedia.org/wiki/File:Kurazukuri Street in Little Edo.jpg">File:Kurazukuri Street in Little Edo.jpg</a></li><li>tokinokane.jpg — <a href="https://commons.wikimedia.org/wiki/File:Kawagoe Toki no Kane 1.jpg">File:Kawagoe Toki no Kane 1.jpg</a></li><li>kita_in.jpg — <a href="https://commons.wikimedia.org/wiki/File:Kitain-2166.jpg">File:Kitain-2166.jpg</a></li><li>tokyo_akiba.jpg — <a href="https://commons.wikimedia.org/wiki/File:Akihabara Electric Town bei Nacht 08.jpg">File:Akihabara Electric Town bei Nacht 08.jpg</a></li><li>izu_omuro.jpg — <a href="https://commons.wikimedia.org/wiki/File:Crater of Mount Omuro (Izu Peninsula)-21.jpg">File:Crater of Mount Omuro (Izu Peninsula)-21.jpg</a></li><li>izu_jogasaki.jpg — <a href="https://commons.wikimedia.org/wiki/File:Ito Jogasaki-Küste Kadowaki-tsuki 2.jpg">File:Ito Jogasaki-Küste Kadowaki-tsuki 2.jpg</a></li><li>atami.jpg — <a href="https://commons.wikimedia.org/wiki/File:The fish harbour colors at the end of the day (50080131752).jpg">File:The fish harbour colors at the end of the day (50080131752).jpg</a></li><li>atami_baien.jpg — <a href="https://commons.wikimedia.org/wiki/File:Atami baien - March 7 2021 various 14 31 12 149000.jpeg">File:Atami baien - March 7 2021 various 14 31 12 149000.jpeg</a></li><li>izu2.jpg — <a href="https://commons.wikimedia.org/wiki/File:Mishima Taisya ac.jpg">File:Mishima Taisya ac.jpg</a></li><li>fuji2.jpg — <a href="https://commons.wikimedia.org/wiki/File:Chureito Pagoda.jpg">File:Chureito Pagoda.jpg</a></li><li>fuji_sengen.jpg — <a href="https://commons.wikimedia.org/wiki/File:Kitaguchi Hongu Fuji Sengen Shrine Oratory Internal.JPG">File:Kitaguchi Hongu Fuji Sengen Shrine Oratory Internal.JPG</a></li><li>fuji_onsen.jpg — <a href="https://commons.wikimedia.org/wiki/File:Onsen-rotenburo-winter2014.ogv">File:Onsen-rotenburo-winter2014.ogv</a></li><li>fuji1.jpg — <a href="https://commons.wikimedia.org/wiki/File:Lake Kawaguchi (Kawaguchi-ko).jpg">File:Lake Kawaguchi (Kawaguchi-ko).jpg</a></li><li>oishi_park.jpg — <a href="https://commons.wikimedia.org/wiki/File:Kawaguchiko, Part III - Kawaguchiko6776.jpg">File:Kawaguchiko, Part III - Kawaguchiko6776.jpg</a></li><li>lawson.jpg — <a href="https://commons.wikimedia.org/wiki/File:Lawson Fuji.jpg">File:Lawson Fuji.jpg</a></li></ul></details></div>
+</body>
+</html>
